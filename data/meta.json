@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "hr-daily",
+ "name": "인사팀 데일리",
+ "cover_word": "HR",
+ "description": "노동법·고용 규제와 금융권 인사·채용 동향을 평일 오전 7시 30분에 정리합니다.",
+ "frequency_label": "평일 오전 7시 30분",
+ "team": "하나캐피탈 인사팀",
+ "news_title": "HR 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "07:30",
+ "web_url": "https://ingstats.github.io/hr-daily",
  "hub_url": ""
 }
